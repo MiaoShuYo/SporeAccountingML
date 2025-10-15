@@ -1,0 +1,7 @@
+*.md
+/.idea/
+/.vs/
+/SporeAccountingML/
+/SporeAccountingML.App/bin/
+/SporeAccountingML.App/obj/
+/SporeAccountingML.App/Properties/
